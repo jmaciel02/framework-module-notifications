@@ -13,7 +13,7 @@ final class ModuleInfo
 
     public function version(): string
     {
-        return '0.1.2';
+        return '0.1.3';
     }
 
     public function description(): string
@@ -30,3 +30,4 @@ final class ModuleInfo
         ];
     }
 }
+
