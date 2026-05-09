@@ -6,7 +6,7 @@
   "license": "proprietary",
   "require": {
     "php": "^8.1",
-    "jmaciel02/framework-core": "^0.1.4"
+    "jmaciel02/framework-core": "^0.1.7"
   },
   "autoload": {
     "psr-4": {
@@ -21,6 +21,7 @@
         "description": "Módulo de notificações para o framework modular",
         "provider": "Jmaciel02\\FrameworkModuleNotifications\\NotificationServiceProvider",
         "routes": "routes/web.php",
+        "views": null,
         "migrations": []
       }
     }
